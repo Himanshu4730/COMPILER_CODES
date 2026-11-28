@@ -1,6 +1,6 @@
 # Compiler Design Parsers in Python
 
-A comprehensive, standalone collection of **Top-Down** and **Bottom-Up** syntax analysis algorithms implemented in Python. Designed for Google Colab and local Python environments, each module includes theoretical explanations, automated parsing table generation, canonical item set construction, and step-by-step stack execution traces.
+A comprehensive, standalone collection of **Top-Down** and **Bottom-Up** syntax analysis algorithms implemented in Python.
 
 ---
 
